@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>treinamento</title>
+</head>
+<style>
+.titulo {
+    text-align: center;
+    font-size: 100px;
+    color: #333;
+    margin-top: 20px;
+}
+.botoes {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+.timer {
+    text-align: center;
+    font-size: 30px;
+    color: #333;
+    margin-top: 20px;
+}
+#start, #stop {
+    text-align: center;
+    padding: 10px;
+    font-size: 20px;
+    margin: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+}   
+#loginBtn {
+    width: 60px;
+    height: 25px;
+    font-size: 15px;
+    cursor: pointer;
+    border-radius: 5px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+}
+input[type="text"], input[type="password"] {
+    padding: 5px;
+    margin: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+.logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 40px;
+}
+</style>
+
+<body>
+    <H1 class="titulo">Album</H1>
+
+
+
+    <div class="botoes">
+
+        <button onclick="start"id="start">Start</button>
+        <button onclick="stop"id="stop">Stop</button>
+
+    </div>
+
+    <div class="timer">
+        Proxima cor em <span id="tempo">3</span> segundos
+
+    </div>
+    
+    <div class="logo">
+        Login:
+        <input type="text" id="login" placeholder="Login" />
+        Senha:
+        <input type="password" id="senha" placeholder="Senha" />
+        <button id="loginBtn">Login</button>
+    </div>
+
+
+</body>
+<script src="./script.js"></script>
+</html>
